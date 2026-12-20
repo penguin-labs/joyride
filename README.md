@@ -25,7 +25,7 @@ To launch from Quick Settings, open the **•••** menu, choose **Add to Quic
 
 To add a home screen widget, open the **•••** menu and choose [**Add Widget to Home**](docs/widget.png). Tap Joy in the widget to start a session. The widget stays empty until the session ends and Joy returns.
 
-During a session, Joyride shares your screen and microphone audio with OpenAI. Return to Joyride and tap **Stop** to end sharing. Sessions end automatically after 10 minutes.
+During a session, Joyride shares your screen and microphone audio with OpenAI. Return to Joyride and tap **Stop** to end sharing. This fork has no fixed Android session timeout. Stop sharing manually, lock the screen, or let the service end the session. Server-side session and usage limits still apply.
 
 ## Develop
 
